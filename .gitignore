@@ -1,6 +1,5 @@
-﻿build/
+build/
 dist/
-*.spec
 *.exe
 *.mp4
 *.mp3
